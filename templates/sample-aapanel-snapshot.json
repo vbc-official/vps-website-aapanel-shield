@@ -1,0 +1,71 @@
+{
+  "metadata": {
+    "hostname": "vps-web-01.example.vn",
+    "os": "Ubuntu 24.04 LTS",
+    "aapanel_version": "7.0.11",
+    "collected_at": "2026-12-18T10:00:00Z"
+  },
+  "ssh": {
+    "port": 22,
+    "permit_root_login": "yes",
+    "password_authentication": true,
+    "pubkey_authentication": true,
+    "max_auth_tries": 6,
+    "x11_forwarding": true,
+    "fail2ban_ssh_enabled": false
+  },
+  "aapanel": {
+    "port": 7800,
+    "ssl_enabled": false,
+    "security_entrance": "/",
+    "basic_auth_enabled": false,
+    "two_factor_enabled": false,
+    "limit_ip_enabled": false,
+    "bind_ip": "0.0.0.0",
+    "api_enabled": true,
+    "api_whitelist_ips": [],
+    "phpmyadmin_public": true,
+    "pure_ftpd_running": true
+  },
+  "firewall": {
+    "ufw_enabled": true,
+    "default_incoming_policy": "allow",
+    "fail2ban_running": false,
+    "nginx_waf_enabled": false,
+    "cloudflare_origin_lock": false,
+    "open_ports": [22, 80, 443, 3306, 6379, 7800, 888]
+  },
+  "nginx": {
+    "server_tokens": true,
+    "tls_protocols": ["TLSv1", "TLSv1.1", "TLSv1.2", "TLSv1.3"],
+    "hsts_enabled": false,
+    "security_headers": {
+      "x_frame_options": false,
+      "x_content_type_options": false,
+      "referrer_policy": false
+    },
+    "rate_limit_enabled": false,
+    "dotfiles_blocked": false
+  },
+  "php": {
+    "version": "8.2",
+    "expose_php": true,
+    "allow_url_include": true,
+    "display_errors": true,
+    "open_basedir_enabled": false,
+    "disable_functions": ["passthru"]
+  },
+  "database": {
+    "mysql_bind_address": "0.0.0.0",
+    "mysql_root_remote_login": true,
+    "mysql_local_infile": true,
+    "redis_bind_address": "0.0.0.0",
+    "redis_requirepass": false
+  },
+  "backup_and_monitoring": {
+    "auto_backup_enabled": false,
+    "offsite_backup_enabled": false,
+    "log_rotation_enabled": true,
+    "fim_baseline_exists": false
+  }
+}

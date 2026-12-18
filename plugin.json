@@ -1,0 +1,20 @@
+{
+  "name": "vps-website-aapanel-shield",
+  "version": "1.0.0",
+  "author": "Vietnam Enterprise Community Development Co., Ltd. (VBC)",
+  "license": "MIT",
+  "description": "aaPanel & VPS website security auditor, webshell/FIM scanner, Nginx Layer-7 WAF & Cloudflare Origin lock | Kiểm toán bảo mật VPS aaPanel, quét webshell & chặn CC/WAF Nginx.",
+  "keywords": [
+    "aapanel",
+    "vps-security",
+    "nginx-waf",
+    "webshell-scanner",
+    "file-integrity-monitoring",
+    "cloudflare-origin-lock",
+    "fail2ban",
+    "anti-cc"
+  ],
+  "skills": [
+    "skills/vps-website-aapanel-shield"
+  ]
+}

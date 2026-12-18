@@ -1,0 +1,9 @@
+__pycache__/
+*.pyc
+*.pyo
+node_modules/
+.DS_Store
+Thumbs.db
+*.tmp
+baseline-temp.json
+*.bak

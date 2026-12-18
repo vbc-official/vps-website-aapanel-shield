@@ -1,0 +1,7 @@
+# Safe Webroot Test Fixture (Benign Documentation)
+# This file is harmless documentation describing test cases used by webshell_malware_scanner.py.
+# During automated verification, a temporary directory is created with synthetic test markers and cleaned up immediately.
+
+1. Obfuscated dynamic execution pattern (simulated PHP/JS/Python marker)
+2. Exposed dotfile or backup artifact (.env, .git/config, dump.sql, wp-config.php.bak)
+3. SHA-256 File Integrity Monitoring (FIM) baseline creation and drift detection
